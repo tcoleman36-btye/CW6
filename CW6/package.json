@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@testing-library/react": "^12.1.5",
+    "bootstrap": "^3.4.1",
+    "react": "^16.14.0",
+    "react-bootstrap": "^0.32.4",
+    "react-dom": "^16.14.0"
+  }
+}

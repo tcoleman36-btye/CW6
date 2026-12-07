@@ -1,0 +1,31 @@
+:root {
+  --card-bg: #fffcf7;
+  --card-radius: 14px;
+  --space-md: 16px;
+  --title-color: #302820;
+}
+
+.app {
+  border: solid black;
+  background-color: lightcyan;
+  border-radius: 24px;
+  padding: 23px;
+}
+
+ h1 {
+  color: rgb(15, 15, 233);
+}
+
+.name {
+  color: rgb(157, 0, 255);
+  font-weight: bold;
+  font-size: 18px;
+}
+
+p {
+  font-size: x-large;
+}
+
+.counter {
+  margin: 20px;
+}
